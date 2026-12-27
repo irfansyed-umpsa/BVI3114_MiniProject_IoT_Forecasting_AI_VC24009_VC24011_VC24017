@@ -14,6 +14,7 @@ An ESP32-based indoor environmental monitoring prototype that collects DHT11 rea
 
 ## Project links
 
+- [Mini Project Report — Google Docs](https://docs.google.com/document/d/1CVpJ8hmtX3m8MEha9G_W4dUC7r6b24dRZJxH-WqHYlc/edit?usp=sharing)
 - [Google Sheets — sensor data, forecasting and AI analysis](https://docs.google.com/spreadsheets/d/1EITiNYhvSup5A7L_W4hoiLt6WkYmj4RjyEu4q1eRsPY/edit?usp=sharing)
 - [Looker Studio — interactive dashboard](https://datastudio.google.com/reporting/da2854dc-141f-4a97-a4e0-6aafe8f651a6)
 
