@@ -30,21 +30,9 @@ Access to these external resources remains subject to their sharing permissions.
 
 ## System architecture
 
-```mermaid
-flowchart TD
-    A[DHT11] -->|GPIO16| B[ESP32 V3.5]
-    B -->|NTP timestamp, JSON batch, HTTPS| C[Apps Script receiver]
-    C --> D[SensorData]
-    D --> E[Adaptive EMA forecasting]
-    E --> F[Forecasts]
-    D --> G[AI data preprocessing]
-    F --> G
-    G --> H[Groq API]
-    H --> I[AI_Analysis]
-    D --> J[Looker Studio]
-    F --> J
-    I --> J
-```
+![System architecture — DHT11, ESP32, Apps Script, Google Sheets, forecasting, Groq and Looker Studio](Documentation/System_Architecture.webp)
+
+*Project report architecture diagram. The forecasting block shows EMA and Linear Regression in the design illustration; the submitted Code.gs V3.3 implements Adaptive EMA without a linear-regression component. See [forecasting implementation](Documentation/Forecasting.md).*
 
 ## Hardware
 
